@@ -45,6 +45,6 @@ A user can send the route to another user
 A user can view a route sent to them
 Users can rate routes
 
-      ##Flex:
+##Flex
 If we run behind schedule we will make just a route tracking service without the social aspects.
 If we are running ahead of schedule then we will look into additional options for the social aspects of the app such as comments on routes as well as implementation on other mobile platforms, such as iOS.
