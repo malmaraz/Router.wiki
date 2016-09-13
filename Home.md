@@ -1,0 +1,50 @@
+###SHORT PROJECT DESCRIPTION
+
+Android App where users can record and share travel routes
+
+##USER FEATURES
+
+User can record routes locally to their phone for later use
+User can send route info to other users
+Route info can be saved and navigated later with Google Navigation
+User can create account to view and share routes with other users
+User can add information for their profile (name, bio…)
+
+##TECHNOLOGIES USED
+
+AWS 
+This app will be hosted by Amazon web services. 
+Webservice
+The app will be using a Python Eve REST API that will be hosted on AWS.
+Database
+Data will be stored in a mySQL database.
+
+SYSTEM OVERVIEW
+
+
+##MIDPOINT MILESTONE GOALS (10/27)
+
+Python Eve REST API is up and running on AWS server
+MySQL database schema finalized and communicating with Python Eve
+Eve endpoints to:
+Create Account
+Submit Route
+Android user interaction fully functional
+UI may need more polishing up
+Local sqlite db may need to be finished
+Android should be communicating with Python Eve instance
+User should be able to create account and sign in / out
+User should be able to record and store route in local and remote db
+
+##FINAL GOALS (12/1)
+
+A user can make a unique profile on the app
+The app can track the user’s geo location
+The app can save a user’s route
+A user can send the route to another user
+A user can view a route sent to them
+Users can rate routes
+
+      ##Flex:
+If we run behind schedule we will make just a route tracking service without the social aspects.
+If we are running ahead of schedule then we will look into additional options for the social aspects of the app such as comments on routes as well as implementation on other mobile platforms, such as iOS.
