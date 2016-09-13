@@ -19,9 +19,6 @@ The app will be using a Python Eve REST API that will be hosted on AWS.
 Database
 Data will be stored in a mySQL database.
 
-SYSTEM OVERVIEW
-
-
 ##MIDPOINT MILESTONE GOALS (10/27)
 
 Python Eve REST API is up and running on AWS server
