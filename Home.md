@@ -1,4 +1,4 @@
-###SHORT PROJECT DESCRIPTION
+##SHORT PROJECT DESCRIPTION
 
 Android App where users can record and share travel routes
 
@@ -18,6 +18,10 @@ Android App where users can record and share travel routes
 &nbsp;&nbsp;&nbsp;&nbsp;The app will be using a Python Eve REST API that will be hosted on AWS.
 * Database  
 &nbsp;&nbsp;&nbsp;&nbsp;Data will be stored in a mySQL database.
+
+
+##SYSTEM OVERVIEW
+![](https://lh5.googleusercontent.com/_n4M4evXm3x5QQjhZ50Ekfvs79pq7_ZCbv_Z4ewrwz76T5KNLzKa-ryi0neEsbfUcwRGwAjqWeN24BgpLMAsbLL1pmYAuSJfeorSFqvBQC1-Wz6bTxmxJkkxefiGBJf9fE0PHkZ7)
 
 ##MIDPOINT MILESTONE GOALS (10/27)
 
