@@ -10,6 +10,16 @@ different end points based on Angel's implementations
 * Android skeleton
   * 6 buttons
 
+### October 5th
+* Discussion of what classes are needed
+  * UML diagrams
+* Overall structure of app
+  * Wireframing mockups: <a href="http://imgur.com/a/ywIXu" target="_blank">Wireframe Drawings</a>
+* App Hierarchy
+  * <a href="http://imgur.com/a/YXdHU" target="_blank"> Hierarchy Drawing </a>
+* API Endpoints
+  * <a href="http://imgur.com/a/loLZV" target="_blank"> Endpoint Drawings </a>
+
 ### October 13th
 * Removing excess modularity out of database
 * Update endpoints, proper formatting
