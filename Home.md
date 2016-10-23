@@ -49,3 +49,6 @@ Android App where users can record and share travel routes
 ##Flex
 If we run behind schedule we will make just a route tracking service without the social aspects.    
 If we are running ahead of schedule then we will look into additional options for the social aspects of the app such as comments on routes as well as implementation on other mobile platforms, such as iOS.
+
+## WireFrames
+[Wireframe Mockups](https://imgur.com/a/GURLo)
