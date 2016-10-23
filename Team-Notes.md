@@ -1,4 +1,4 @@
-## Meeting Notes
+## _Meeting Notes_
 
 ### September 27th
 * API  
@@ -19,7 +19,8 @@ different end points based on Angel's implementations
 * Testing endpoints with postman
 * Learn how to write tests for endpoints/flask
 
-### _Retrospective_ October 18th
+## _Retrospective_
+### October 18th
 * **Went well**
   * Good modular code! (1 votes)
   * our git game is on point (1 votes)
