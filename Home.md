@@ -93,7 +93,7 @@ This tests that when a user submits a route to the shared db, it remains and the
 
 
 |Actor | Actor's Goal | Use Case Name |
-| :------------- |:-------------| :-----:|
+| :------------- |:-------------| :-----|
 |User|	To start recording a route and have the application save it for later | Record |
 |User|	To share a previously recorded route with someone on their friends list | Share |
 |User|	To download a publicly shared route to their locally available routes | Download Searched |
