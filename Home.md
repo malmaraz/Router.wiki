@@ -79,3 +79,14 @@ Tests that it returns only routes within radius, and 0 if none
 ###uploadRoute_Test.py
 
 This tests that when a user submits a route to the shared db, it remains and there is no duplicate
+
+## Requirements and Use Cases
+
+| Identifier    | Priority      | Requirement|
+| :------------- |:-------------:| :-----|
+|REQ1|	5  |	The user should be able to record a route. |
+|REQ2|	4  |	The user can share a recorded route. |
+|REQ3|	4  |	The user is able to download a route their friend shared with them.|
+|REQ4|	2  |	The user can search through routes that are publicly shared.|
+|REQ5|	4  |	The user can manage their account. (e.g. change email, change phone number, update password)|
+|REQ6|	2  |	The user can manage their friends list. (e.g. add a new friend, remove a friend)|
