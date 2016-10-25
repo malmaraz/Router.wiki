@@ -79,28 +79,3 @@ Tests that it returns only routes within radius, and 0 if none
 ###uploadRoute_Test.py
 
 This tests that when a user submits a route to the shared db, it remains and there is no duplicate
-
-
-## Meeting Notes
-###9/7
-* API -different end points based on Angels implementations 
-* create user 
-* upload route 
-* download route 
-* routes nearby make modular
-* Android skeleton -6 buttons
-
-###10/13
-* Removing excess modularity out of database
-* Update endpoints, proper formatting
-* Fixing issues with app.py
-* How to properly push and branch to master
-* Getting new flasks testing working properly with circleci
-* Testing endpoints with postman
-* Learn how to write tests for endpoints/flask
-
-###10/21
-* Demo Tuesday!
-* Get UI presentable
-* Test and fix up the Backend
-* Get the Maps activity started
