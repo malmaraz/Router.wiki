@@ -90,3 +90,15 @@ This tests that when a user submits a route to the shared db, it remains and the
 |REQ4|	2  |	The user can search through routes that are publicly shared.|
 |REQ5|	4  |	The user can manage their account. (e.g. change email, change phone number, update password)|
 |REQ6|	2  |	The user can manage their friends list. (e.g. add a new friend, remove a friend)|
+
+
+|Actor | Actor's Goal | Use Case Name |
+| :------------- |:-------------| :-----:|
+|User|	To start recording a route and have the application save it for later | Record |
+|User|	To share a previously recorded route with someone on their friends list | Share |
+|User|	To download a publicly shared route to their locally available routes | Download Searched |
+|User|	To download a route shared with them via friend	| Download Shared |
+|User|	To add a new friend to their friends list | Add Friend |
+|User|	To remove a friend from their friends list | Remove Friend |
+|User|	To create an account on the application with an email and password | Create Account |
+|User|	To view any of their own previously recorded routes | View Route History |
