@@ -66,3 +66,9 @@ If we are running ahead of schedule then we will look into additional options fo
 * Getting new flasks testing working properly with circleci
 * Testing endpoints with postman
 * Learn how to write tests for endpoints/flask
+
+###10/21
+* Demo Tuesday!
+* Get UI presentable
+* Test and fix up the Backend
+* Get the Maps activity started
