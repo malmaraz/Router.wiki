@@ -25,8 +25,8 @@ Android App where users can record and share travel routes
 
 ##MIDPOINT MILESTONE GOALS (10/27)
 
-* Python Eve REST API is up and running on AWS server
-* MySQL database schema finalized and communicating with Python Eve   
+* Python Flask REST API is up and running on AWS server
+* MySQL database schema finalized and communicating with Python Flask
 &nbsp;&nbsp;&nbsp;&nbsp;Eve endpoints to:    
 &nbsp;&nbsp;&nbsp;&nbsp;- Create Account    
 &nbsp;&nbsp;&nbsp;&nbsp;- Submit Route    
