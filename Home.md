@@ -83,7 +83,7 @@ Tests that it returns only routes within radius, and 0 if none
 
 This tests that when a user submits a route to the shared db, it remains and there is no duplicate
 
-## Requirements and Use Cases
+## Requirements Table 
 
 | Identifier    | Priority      | Requirement|
 | :------------- |:-------------:| :-----|
@@ -94,7 +94,7 @@ This tests that when a user submits a route to the shared db, it remains and the
 |REQ5|	4  |	The user can manage their account. (e.g. change email, change phone number, update password)|
 |REQ6|	2  |	The user can manage their friends list. (e.g. add a new friend, remove a friend)|
 
-
+## Use Cases Table
 |Actor | Actor's Goal | Use Case Name |
 | :------------- |:-------------| :-----|
 |User|	To start recording a route and have the application save it for later | Record |
