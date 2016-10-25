@@ -15,9 +15,9 @@ Android App where users can record and share travel routes
 * AWS  
 &nbsp;&nbsp;&nbsp;&nbsp;This app will be hosted by Amazon web services. 
 * Webservice  
-&nbsp;&nbsp;&nbsp;&nbsp;The app will be using a Python Eve REST API that will be hosted on AWS.
+&nbsp;&nbsp;&nbsp;&nbsp;The app will be using a Python Flask REST API that will be hosted on AWS.
 * Database  
-&nbsp;&nbsp;&nbsp;&nbsp;Data will be stored in a mySQL database.
+&nbsp;&nbsp;&nbsp;&nbsp;Data will be stored in a mySQL database also on AWS.
 
 
 ##SYSTEM OVERVIEW
@@ -52,6 +52,34 @@ If we are running ahead of schedule then we will look into additional options fo
 
 ## WireFrames
 [Wireframe Mockups](https://imgur.com/a/GURLo)
+
+## Integration Tests
+
+###checLogin_Test.py
+
+This test checks that the user credentials for logging in are correct.
+Tests against our dbConnector
+
+###createUser_Test.py
+
+This test tests that our database and REST endpoint do not allow duplicates
+It also tests that the userId is returned to the client after creation
+
+###downloadRoute_Test.py
+
+This test ensures that we get correct responses for when we are downloading a route
+DB should return entirety of route info (id, route, startLat, startLon, userId, routeName)
+
+##getNearMe_Test.py
+
+This tests that a user is given the correct nearby routes when they query for routes near me
+Tests against database and radius endpoint to ensure that we only get routes within a radius from user
+Tests that it returns only routes within radius, and 0 if none
+
+###uploadRoute_Test.py
+
+This tests that when a user submits a route to the shared db, it remains and there is no duplicate
+
 
 ## Meeting Notes
 ###9/7
