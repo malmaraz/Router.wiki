@@ -55,7 +55,11 @@ If we are running ahead of schedule then we will look into additional options fo
 
 ## Meeting Notes
 ###9/7
-* API -different end points based on Angels implementations •create user •upload route •download route •routes nearby make modular
+* API -different end points based on Angels implementations 
+* create user 
+* upload route 
+* download route 
+* routes nearby make modular
 * Android skeleton -6 buttons
 
 ###10/13
