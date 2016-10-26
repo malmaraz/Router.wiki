@@ -30,13 +30,13 @@ Android App where users can record and share travel routes
 
 * Python Flask REST API is up and running on AWS server
 * MySQL database schema finalized and communicating with Python Flask
-&nbsp;&nbsp;&nbsp;&nbsp;Eve endpoints to:    
+&nbsp;&nbsp;&nbsp;&nbsp;Endpoints to:    
 &nbsp;&nbsp;&nbsp;&nbsp;- Create Account    
 &nbsp;&nbsp;&nbsp;&nbsp;- Submit Route    
 * Android user interaction fully functional
 * UI may need more polishing up
 * Local sqlite db may need to be finished
-* Android should be communicating with Python Eve instance
+* Android should be communicating with Python Flask instance
 * User should be able to create account and sign in / out
 * User should be able to record and store route in local and remote db
 
