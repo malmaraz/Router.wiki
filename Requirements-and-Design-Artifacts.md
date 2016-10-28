@@ -30,7 +30,8 @@
 |User|	To view any of their own previously recorded routes | View Route History (UC-8)|
 
 ## Elaborated Use Cases
-[Use Case Record Route](https://docs.google.com/document/d/1yjdLPCF32D1aqtD4DjooWw_E_UyJy4yT8yySA0tGWNY/pub)        [Use Case Download Shared](https://docs.google.com/document/d/1c7eNu_jwgLfOE9sq4pTqS4LbpFve58WlcTcUkxrMMSI/pub)   
+[Use Case Record Route](https://docs.google.com/document/d/1yjdLPCF32D1aqtD4DjooWw_E_UyJy4yT8yySA0tGWNY/pub)   
+[Use Case Download Shared](https://docs.google.com/document/d/1c7eNu_jwgLfOE9sq4pTqS4LbpFve58WlcTcUkxrMMSI/pub)   
 [Use Case View Route History](https://docs.google.com/document/d/1zTF9KUmY0ZE_GUNKTDUoMfaaWfCcPn_jdrwI1i65eqI/pub)   
 [Use Case Share](https://docs.google.com/document/d/15Tvi3dNrFx2MA3OyZybidP-hHk9-2CEJDrCxT7n9DR8/pub)  
 
