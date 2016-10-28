@@ -1,5 +1,5 @@
 | _Table Of Contents_ |
-| :---------------: |
+| :--------------- |
 | [Requirements Table](https://github.com/malmaraz/Router/wiki/Requirements-and-Design-Artifacts#requirements-table) |
 | [Use Cases Table](https://github.com/malmaraz/Router/wiki/Requirements-and-Design-Artifacts#use-cases-table) |
 | [Elaborated Use Cases](https://github.com/malmaraz/Router/wiki/Requirements-and-Design-Artifacts#elaborated-use-cases) |
