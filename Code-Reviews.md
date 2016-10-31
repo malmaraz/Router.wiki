@@ -9,7 +9,8 @@ Laura Chavez<br>
 LINK HERE
 
 Angel Soriano<br>
-LINK HERE
+[Significant Comments](http://csumbse.net/D48)<br>
+[Vital Contribution](http://csumbse.net/D47)<br>
 
 Pearce Reinsch<br>
 LINK HERE
