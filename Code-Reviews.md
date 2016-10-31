@@ -1,7 +1,8 @@
 ##Significant Code Reviews Per Team Member
 
 Martin Almaraz<br>
-[First major commit for Connector class](http://csumbse.net/D82)
+[Significant Comments](http://csumbse.net/D82)
+[Vital Contribution](http://csumbse.net/D124)
 
 Laura Chavez<br>
 LINK HERE
