@@ -1,5 +1,3 @@
-## Code Reviews
-
 ## Integration Tests
 -- All of these test, are testing our API Endpoints.
 
