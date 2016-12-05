@@ -1,5 +1,5 @@
-## Final Product
-### Project Goals
+## Final Product _91%_
+### Project Goals _83%_
 * A user can make a unique profile on the app (**100%**)
   * User is able to create a new account on our app with a username and password. With the same username and password the user can log back into app
 * The app can track the user’s geo location (**100%**)
@@ -13,17 +13,17 @@
 * Users can rate routes (**0%**)
   * This social functionality was not implemented into the app at all.
 
-### Extra Features
+### Extra Features _100%_
 Although the last project goal was not met, the final product contains extra features
-* Background recording
+* Background recording (**100%**)
   * App can record a route as it is running in the background, which means the user does not need to have app open to be recording
-* Get nearby public routes
+* Get nearby public routes (**100%**)
   * In the `Maps` activity, the user can press the nearby button which will then show any routes that are nearby the user's current location
-* Google Login
+* Google Login (**100%**)
   * The user is able to login to our app with their Gmail credentials. 
-* User privacy 
+* User privacy (**100%**)
   * User can setup their privacy settings.
   * PRIVATE - User is private to all other users on app, cannot be found when searching for friends
   * PUBLIC - User is visible to all other users on app, 
-* Upload route
+* Upload route (**100%**)
   * User is given option to upload their route 'publicly' which means it is visible to all users.
