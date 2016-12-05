@@ -48,6 +48,31 @@ different end points based on Angel's implementations
 * Research Google Maps and Login API
   * For now, add your own key through Google Developer Console
 
+### November 15th
+* Android API's should work for all
+ * Google Maps API
+ * Google Login API
+* Develop ideas on map recording
+* Wire up backend with front end
+* Maps should have buttons for functionalities
+* Social aspect of app is not priority as of now
+* Login, Create User, Logout should be functional now
+* Plan to meet during week for "hackathon"
+* for code reviews:
+  * branch everything
+  * try to add at least one comment
+  * make test plans reasonable, or say “none”
+
+
+### November 22nd
+* Finish profile page
+* Add splash page and redirect user accordingly
+* Search function should be complete
+  * search - not case sensitive
+  * search 'blank' will give everything
+* Finish all of front end right now
+* Begin adding `friends` functionality
+
 ## _Retrospective_
 ### October 18th
 * **Went well**
