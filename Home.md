@@ -12,9 +12,6 @@
 
 Android App where users can record and share travel routes
 
-##Supporting Documentation
-[Link to Google Drive folder containing supporting documentation such as UML & Sequence diagrams](https://drive.google.com/drive/folders/0B2l2blC8hw-QdXBjSkF0T0ViNnM?usp=sharing)
-
 ##USER FEATURES
 
 * User can record routes locally to their phone for later use
