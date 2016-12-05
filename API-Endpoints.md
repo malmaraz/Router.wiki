@@ -43,20 +43,25 @@ routerdb.comihjibyagr.us-west-2.rds.amazonaws.com:3306
  * Route is composed of (route_name, route, start_point_lat, start_point_lon)
 
 ### _processRequest_
-* Input: 
-* Output: 
+* Input: userId of user stored in db, friendId from the friend request received, response the user's acceptance or denial of friend request
+* Output: Success if the request was successfully deleted from db
 
-### _processRequest_
-* Input: 
-* Output: 
+### _removeFriend_
+* Input: userId of user stored in db, friendId of friend to be removed
+* Output: Success / Failure if friend relationship was deleted
 
-processRequest
-removeFriend.py	added appropriate logs to these endpoints	a day ago	63.64%
-searchFriends.py	added appropriate logs to these endpoints	a day ago	63.16%
-shareRoute.py	added appropriate logs to these endpoints	a day ago	52.00%
-updateUser.py	added appropriate logs to these endpoints	a day ago	56.52%
-uploadRoute.py
+### _searchFriends_
+* Input: username of friends to be searched for
+* Output: List of users that match username
 
-###uploadRoute:
-Input: Starting point, name, creator, path<br>
-Output: Remote db routeId<br>
+### _shareRoute_
+* Input: senderID of user that is sending route, receiverID of friend to send route to, as well as route info (route, routeId, routeName, startLatitude, startLongitude)
+* Output: Success / Failure if route was shared successfully
+
+### _updateUser_
+* Input: User's info to be updated (username, password, bio, privacy, userid, email)
+* Output: Success / Failure if user info was update successfully
+
+### _uploadRoute_
+* Input: Starting point, name, creator, path<br>
+* Output: Remote db routeId<br>
