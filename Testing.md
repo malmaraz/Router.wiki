@@ -1,5 +1,6 @@
 ## Integration Tests
--- All of these test, are testing our API Endpoints.
+-- All of these test, are testing our API Endpoints.  
+Most test can be found [here](https://github.com/malmaraz/Router/tree/master/router/src/test)
 
 ###checkLogin_Test.py
 
