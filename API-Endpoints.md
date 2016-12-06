@@ -5,7 +5,9 @@
 routerdb.comihjibyagr.us-west-2.rds.amazonaws.com:3306
 
 ## Endpoints
-#### Link to endpoints within repo [link](https://github.com/malmaraz/Router/tree/master/router/src/rest/endpoints)
+#### Link to endpoints within repo [link](https://github.com/malmaraz/Router/tree/master/router/src/rest/endpoints)  
+#### Logs created by endpoints can be found on AWS instance
+* Team members must logon to AWS console, and download the log zip file.
 
 ### _addFriend_
 * Input: user_id, friend_id
