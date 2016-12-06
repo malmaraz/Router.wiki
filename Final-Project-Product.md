@@ -27,3 +27,6 @@ Although the last project goal was not met, the final product contains extra fea
   * PUBLIC - User is visible to all other users on app, 
 * Upload route (**100%**)
   * User is given option to upload their route 'publicly' which means it is visible to all users.
+
+### Final Product Presentation
+[Presentation] (https://docs.google.com/presentation/d/1gaT_ooVMes6Bg3wmFZephj4AqvTxdmvJwfjwmxWuapc/edit#slide=id.p)
